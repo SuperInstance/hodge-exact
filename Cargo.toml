@@ -1,0 +1,11 @@
+[package]
+name = "hodge-exact"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Exact rational Hodge decomposition and Betti numbers on simplicial complexes, no tolerances"
+repository = "https://github.com/SuperInstance/hodge-exact"
+keywords = ["hodge", "betti", "simplicial", "exact-arithmetic"]
+categories = ["science", "mathematics"]
+[dependencies]
